@@ -106,6 +106,7 @@ def classify_intent(user_input, history, recheck=False):
         [분류 예시]
 
         "안냥 지현아" → FREE
+        "정책을 알려주는 거야?" → FREE
         "너는 어떤 내용에 답변하는 메이트야?" → FREE
         "너는 무슨 역할을 하는 챗봇이야?" → FREE
         "너의 장점은 뭐야?" → FREE
